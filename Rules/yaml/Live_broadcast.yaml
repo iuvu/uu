@@ -6,6 +6,19 @@ payload:
  - DOMAIN-SUFFIX,m16tv.cfd
  - DOMAIN-SUFFIX,tvm4a1.cfd
 
+# > Gary's
+ - DOMAIN-SUFFIX,3fbf38fe.wurl.com
+ - DOMAIN-SUFFIX,akamaized.net
+ - DOMAIN-SUFFIX,amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv
+ - DOMAIN-SUFFIX,amg01918-cnnus-amg01918c2-xumo-us-6436.playouts.now.amagi.tv
+ - DOMAIN-SUFFIX,cdn.omxx.net
+ - DOMAIN-SUFFIX,cloudfront.net
+ - DOMAIN-SUFFIX,delivery.roku.com
+ - DOMAIN-SUFFIX,garysclub.us.ci
+ - DOMAIN-SUFFIX,originein.in
+ - DOMAIN-SUFFIX,playouts.now.amagi.tv
+ - DOMAIN-SUFFIX,sharewithyou.dpdns.org
+
 # > IPTV888
 
  - DOMAIN-SUFFIX,tv123.cc.cd
